@@ -1,0 +1,37 @@
+{
+  "name": "meteora-copytrading-bot",
+  "version": "1.0.0",
+  "description": "Solana copy trading bot for Meteora (DBC, DAMM v1, v2, DLMM)",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "solana",
+    "meteora",
+    "copy-trading",
+    "trading-bot",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.29.0",
+    "@meteora-ag/dlmm": "^1.0.0",
+    "@meteora-ag/sdk": "^1.0.0",
+    "@solana/web3.js": "^1.87.6",
+    "@grpc/grpc-js": "^1.9.14",
+    "@grpc/proto-loader": "^0.7.10",
+    "dotenv": "^16.3.1",
+    "bs58": "^5.0.0",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
