@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package yellowstone;
+
+service YellowstoneGrpc {
+  rpc Subscribe(SubscribeRequest) returns (stream SubscribeUpdate);
+}
+
+message SubscribeRequest {
+  AccountsFilter accounts = 1;
+}
+
+message AccountsFilter {
+  SolanaAccountsFilter solana = 1;
+}
+
+message SolanaAccountsFilter {
+  repeated string account = 1;
+}
+
+message SubscribeUpdate {
+  Transaction transaction = 1;
+  uint64 slot = 2;
+}
+
+message Transaction {
+  string signature = 1;
+  repeated string accountKeys = 2;
+  repeated string programIds = 3;
+  bytes data = 4;
+}
